@@ -1,0 +1,26 @@
+# TravelTrack Backend Requirements
+
+# Web Framework
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.23
+alembic>=1.12.1
+pyodbc>=4.0.39
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.0.1
+
+# Environment Variables
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.3
+
+# Validation
+pydantic>=2.5.0
+email-validator>=2.1.0
+
+# Utilities
+python-dateutil>=2.8.2
